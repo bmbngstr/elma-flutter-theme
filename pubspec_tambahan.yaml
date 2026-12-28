@@ -1,0 +1,17 @@
+# Gabungkan ke bagian "flutter:" yang sudah ada di pubspec.yaml.
+# Jangan membuat bagian "flutter:" kedua.
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/elma-mark-3d.png
+
+  fonts:
+    - family: DMSans
+      fonts:
+        - asset: assets/fonts/DMSans-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/DMSans-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/DMSans-Bold.ttf
+          weight: 700
